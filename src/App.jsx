@@ -4,6 +4,7 @@ import About from "./components/About"
 import Skills from "./components/Skills"
 import Projects from "./components/projects"
 import Contact from "./components/Contact"
+import GithubStats from "./components/GithubStats"
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <About />
       <Skills />
       <Projects />
+      <GithubStats />
       <Contact />
     </>
   )
